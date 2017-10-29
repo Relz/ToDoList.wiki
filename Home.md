@@ -1,1 +1,2 @@
-Welcome to the ToDoList wiki!
+Добро пожаловать на Wiki проекта ToDoList!
+Справа в меню вы можете найти все наши статьи.
